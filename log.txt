@@ -1,0 +1,37 @@
+name     : laravel/jetstream
+descrip. : Tailwind scaffolding for the Laravel framework.
+keywords : auth, laravel, tailwind
+versions : * v5.4.0
+released : 2025-11-25, 2 months ago
+type     : library
+license  : MIT License (MIT) (OSI approved) https://spdx.org/licenses/MIT.html#licenseText
+homepage : 
+source   : [git] https://github.com/laravel/jetstream.git 5a83a20b419c2b2c42a8c2407ca4647d8734456b
+dist     : [zip] https://api.github.com/repos/laravel/jetstream/zipball/5a83a20b419c2b2c42a8c2407ca4647d8734456b 5a83a20b419c2b2c42a8c2407ca4647d8734456b
+path     : /var/www/html/vendor/laravel/jetstream
+names    : laravel/jetstream
+
+support
+issues : https://github.com/laravel/jetstream/issues
+source : https://github.com/laravel/jetstream
+
+autoload
+psr-4
+Laravel\Jetstream\ => src/
+
+requires
+ext-json *
+illuminate/console ^11.0|^12.0
+illuminate/support ^11.0|^12.0
+laravel/fortify ^1.20
+mobiledetect/mobiledetectlib ^4.8.08
+php ^8.2.0
+symfony/console ^7.0
+
+requires (dev)
+inertiajs/inertia-laravel ^2.0
+laravel/sanctum ^4.0
+livewire/livewire ^3.3
+mockery/mockery ^1.0
+orchestra/testbench ^9.15|^10.8
+phpstan/phpstan ^1.10
